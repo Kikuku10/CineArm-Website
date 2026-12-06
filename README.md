@@ -31,7 +31,7 @@
 | `devices.html` | 支持的设备：跟焦马达、索尼相机控制 |
 | `basics.html` | 入门科普：机械臂由什么组成、控制柜、示教器、防抖算法 |
 | `guide.html` | 避坑指南：二手选购、验机、价格区间、真实踩坑记录 |
-| `plans.html` | 全部免费：价格说明 |
+| `plans.html` | 价格：免费版与 ¥999 完整版对比 |
 | `thanks.html` | 鸣谢名单与支持方式 |
 | `faq.html` | 常见问题（一条一句答案） |
 | `disclaimer.html` | 免责声明 |
@@ -95,7 +95,7 @@ A personal site about shooting with a collaborative robot arm — not a company 
 | `devices.html` | Supported focus motors and Sony camera control |
 | `basics.html` | How an arm works: cabinet types, teach pendants, what “shake suppression” really means |
 | `guide.html` | Used-arm buying guide: inspection, price bands, real mistakes |
-| `plans.html` | Free in full: pricing notes |
+| `plans.html` | Pricing: free tier vs 999 CNY full version |
 | `thanks.html` | Acknowledgements and how to support |
 | `faq.html` | Short answers to the questions people ask most |
 | `en/` | Full English mirror of every page |
